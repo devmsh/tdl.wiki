@@ -14,3 +14,9 @@ In this TDL course, we will build the core of `Competitive Training Booking` sol
 1. API Driven
 1. No interest in UI/UX side
 1. Open for changes
+
+# What's next
+1. Download PHPStorm
+1. Clone the repo
+1. Configure the project in PHPStorm
+1. Start coding!
